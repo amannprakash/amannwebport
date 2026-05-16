@@ -1,0 +1,428 @@
+/*---------------------------------------------------------------------
+  DevOps Portfolio — Responsive (complements style.css)
+---------------------------------------------------------------------*/
+
+@media (min-width: 1200px) and (max-width: 1342px) {
+  .about .about_img {
+    margin-left: 0;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .text-bg h1 {
+    font-size: 52px;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  .we_do .we_box h3 {
+    font-size: 1.1rem;
+    line-height: 1.35;
+  }
+
+  .software .titlepage {
+    padding: 28px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  #banner1 .carousel-caption {
+    padding: 88px 0 64px;
+  }
+
+  .text-bg h1 {
+    font-size: 42px;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+
+  .carousel-item:first-child .text-bg h1::after {
+    font-size: 13px;
+    letter-spacing: 0.22em;
+    margin-top: 12px;
+  }
+
+  .carousel-item:not(:first-child) .text-bg h1 {
+    font-size: 38px;
+  }
+
+  .text-bg span {
+    font-size: 13px;
+    letter-spacing: 0.22em;
+  }
+
+  .text-bg .read_more {
+    margin-top: 28px !important;
+  }
+
+  .text-bg ul.social_team {
+    margin-top: 24px;
+  }
+
+  .software .titlepage {
+    float: none;
+    max-width: 100%;
+    margin-bottom: 32px;
+  }
+
+  .software .titlepage p {
+    padding: 20px;
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .software .software_img figure img {
+    max-height: 420px;
+  }
+
+  ul.social_team li a {
+    margin: 0 6px;
+  }
+
+  .about {
+    padding: 70px 0 60px;
+  }
+
+  .we_do,
+  .we_do2 {
+    padding: 70px 0 80px;
+  }
+
+  .we_do .we_box,
+  .we_do2 .we_box2 {
+    min-height: 240px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .header {
+    padding: 14px 20px;
+  }
+
+  #banner1 .carousel-caption {
+    padding: 80px 0 60px;
+  }
+
+  .text-bg h1 {
+    font-size: 38px;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+
+  .carousel-item:not(:first-child) .text-bg h1 {
+    font-size: 34px;
+  }
+
+  .text-bg span {
+    font-size: 12px;
+    letter-spacing: 0.2em;
+  }
+
+  .titlepage h2 {
+    font-size: 1.65rem;
+  }
+
+  .software {
+    padding: 60px 0;
+  }
+
+  .software .titlepage {
+    padding: 24px;
+    float: none;
+  }
+
+  .software .titlepage h2 {
+    padding-top: 0;
+  }
+
+  .about {
+    padding: 60px 0 50px;
+  }
+
+  .about .titlepage {
+    padding: 24px;
+  }
+
+  .social_box {
+    margin: -50px 16px 0 !important;
+    max-width: 100%;
+  }
+
+  .testimonial_box {
+    margin: 100px 0 24px;
+    padding: 32px 16px;
+    transform: none;
+  }
+
+  .testimonial_box,
+  .testimonial_box figure,
+  .testimonial_box h3,
+  .testimonial_box p,
+  .testimonial_box i img {
+    transform: none;
+  }
+
+  .padding_right2 {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  #banner1 a.carousel-control-prev {
+    right: 70px;
+  }
+
+  #banner1 a.carousel-control-next {
+    right: 16px;
+  }
+}
+
+@media (max-width: 575px) {
+  html {
+    scroll-padding-top: 72px;
+  }
+
+  .header {
+    padding: 12px 16px;
+  }
+
+  .logo {
+    max-width: 160px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  #banner1 .carousel-item,
+  #banner1 .carousel-inner,
+  .banner_main #banner1 {
+    min-height: 100svh;
+  }
+
+  #banner1 .carousel-caption {
+    padding: 72px 0 56px;
+  }
+
+  .text-bg h1 {
+    font-size: 32px;
+    letter-spacing: -0.01em;
+    padding-bottom: 4px;
+    line-height: 1.2;
+  }
+
+  .carousel-item:first-child .text-bg h1::after {
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    margin-top: 10px;
+  }
+
+  .carousel-item:not(:first-child) .text-bg h1 {
+    font-size: 28px;
+  }
+
+  .text-bg span {
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    line-height: 1.4;
+  }
+
+  .text-bg ul.social_team {
+    margin-top: 24px;
+    gap: 12px;
+  }
+
+  .text-bg ul.social_team li a {
+    width: 44px;
+    height: 44px;
+    font-size: 17px;
+  }
+
+  .text-bg .read_more {
+    margin-top: 24px !important;
+    min-width: 150px;
+    padding: 12px 28px;
+    font-size: 12px;
+    border-radius: 10px;
+  }
+
+  #banner1 .carousel-control-prev,
+  #banner1 .carousel-control-next {
+    width: 38px;
+    height: 38px;
+    font-size: 14px;
+    bottom: 18px;
+  }
+
+  #banner1 a.carousel-control-prev {
+    right: calc(50% + 48px);
+  }
+
+  #banner1 a.carousel-control-next {
+    left: calc(50% + 48px);
+  }
+
+  #banner1 .carousel-indicators {
+    bottom: 20px;
+  }
+
+  .titlepage h2 {
+    font-size: 1.5rem;
+  }
+
+  .phead {
+    font-size: 1.5rem;
+  }
+
+  .about {
+    padding: 50px 0 40px;
+  }
+
+  .about .about_img {
+    margin-left: 0;
+    margin-top: 16px;
+  }
+
+  .about .titlepage {
+    padding: 20px;
+  }
+
+  .about .titlepage p {
+    padding: 20px 16px;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .software {
+    padding: 50px 0;
+  }
+
+  .software .software_img figure img {
+    max-height: 280px;
+  }
+
+  .software .titlepage {
+    padding: 20px;
+    margin-bottom: 24px;
+  }
+
+  .we_do,
+  .we_do2 {
+    padding: 50px 0 60px;
+  }
+
+  .we_do .titlepage {
+    padding-bottom: 32px;
+  }
+
+  .we_do .we_box,
+  .we_do2 .we_box2 {
+    min-height: auto;
+    padding: 28px 20px;
+  }
+
+  .we_do .we_box h3,
+  .we_do2 .we_box2 h3 {
+    font-size: 1.1rem;
+  }
+
+  .we_do .we_box p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .social_box {
+    margin-top: -40px !important;
+    max-width: 100%;
+    margin-left: 12px !important;
+    margin-right: 12px !important;
+  }
+
+  .testimonial_box {
+    margin: 80px 0 20px;
+    padding: 28px 12px;
+    transform: none;
+  }
+
+  .testimonial_box p {
+    font-size: 14px;
+    padding: 8px 12px;
+    line-height: 1.65;
+  }
+
+  .testimonial_box,
+  .testimonial_box figure,
+  .testimonial_box h3,
+  .testimonial_box p,
+  .testimonial_box i img {
+    transform: none;
+  }
+
+  .d_none {
+    display: none;
+  }
+
+  .right_bottun {
+    margin-top: 0;
+  }
+
+  .openbtn {
+    padding: 8px;
+  }
+
+  .read_more {
+    min-width: 140px;
+    padding: 14px 20px;
+    font-size: 12px;
+  }
+
+  #banner1 .carousel-control-prev,
+  #banner1 .carousel-control-next {
+    width: 40px;
+    height: 40px;
+    font-size: 14px;
+    bottom: 24px;
+  }
+
+  #banner1 a.carousel-control-prev {
+    right: 60px;
+  }
+
+  #banner1 a.carousel-control-next {
+    right: 12px;
+  }
+
+  .sidepanel a {
+    padding: 12px 24px;
+    font-size: 15px;
+  }
+}
+
+/* Hero reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .text-bg,
+  .banner_main::before,
+  .banner_main::after {
+    animation: none !important;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .loader_bg {
+    animation: none;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
